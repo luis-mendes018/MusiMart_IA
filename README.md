@@ -47,3 +47,5 @@ pip install -r requirements.txt
 ```python
 GEMINI_API_KEY = "SUA_CHAVE_AQUI"
 ```
+
+OBS: Necessário a versão 3.12.0 do Python instalado na máquina
